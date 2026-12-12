@@ -201,6 +201,12 @@ export default function HomePage() {
         </div>
       </header>
 
+      <div className="bg-[#e8f4fa] border-b border-[#cce5f3]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 text-center text-sm font-semibold text-[#005a8d]">
+          Original Turnitin AI Report for Free
+        </div>
+      </div>
+
       {/* Main Content */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Column: Upload & Settings */}
