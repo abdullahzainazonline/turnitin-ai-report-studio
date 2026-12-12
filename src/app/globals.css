@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), "Noto Sans", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-lexend), "Lexend Deca", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
