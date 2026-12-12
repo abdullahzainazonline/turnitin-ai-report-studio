@@ -179,21 +179,24 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col">
       {/* Turnitin Top Bar */}
       <header className="bg-white border-b border-slate-200 sticky top-0 z-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-4">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-16 py-2 sm:py-0 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2 sm:gap-4 min-w-0">
             {/* Genuine Turnitin Logo extracted from report */}
             <img
               src="/assets/turnitin-logo.png"
               alt="turnitin"
-              className="h-7 w-auto select-none"
+              className="h-6 sm:h-7 w-auto select-none shrink-0"
             />
             <div className="h-5 w-px bg-slate-200 hidden sm:block" />
             <span className="text-sm font-medium text-slate-600 hidden sm:inline">
               AI Writing Detection — Quick Submit
             </span>
           </div>
-          <div className="flex items-center gap-2 text-xs text-slate-500">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#e8f4fa] text-[#005a8d] font-medium">
+          <div className="flex items-center gap-2 text-[10px] sm:text-xs text-slate-500 shrink-0">
+            <span className="text-right leading-tight">
+              Developed by <span className="font-semibold text-slate-700">Abdullah Zain</span>
+            </span>
+            <span className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#e8f4fa] text-[#005a8d] font-medium">
               <span className="w-2 h-2 rounded-full bg-[#0094d8]" />
               2026 Report Format
             </span>
@@ -208,7 +211,7 @@ export default function HomePage() {
       </div>
 
       {/* Main Content */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6">
         {/* Left Column: Upload & Settings */}
         <section className="lg:col-span-5 space-y-5">
           {/* Upload Card */}
@@ -590,7 +593,7 @@ export default function HomePage() {
                 <iframe
                   src={`${pdfUrl}#toolbar=1&navpanes=0&view=FitH`}
                   title="Turnitin AI Report PDF Preview"
-                  className="w-full flex-1 min-h-[680px] border-0"
+                  className="w-full flex-1 min-h-[480px] sm:min-h-[680px] border-0"
                 />
               </div>
             </>
